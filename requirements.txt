@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+streamlit
+faster-whisper
+sqlalchemy
+python-multipart
+requests
+av==18.1.0
